@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Community</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Times New Roman', Times, serif;
+        }
+
+        .navbar {
+            overflow: hidden;
+            background-color: #000000;
+        }
+
+        .navbar a {
+            float: left;
+            font-size: 16px;
+            color: white;
+            text-align: center;
+            padding: 14px 16px;
+            text-decoration: none;
+        }
+
+        .dropdown {
+            float: left;
+            overflow: hidden;
+        }
+
+        .dropdown .dropbtn {
+            font-size: 16px;
+            border: none;
+            outline: none;
+            color: white;
+            padding: 14px 16px;
+            background-color: inherit;
+            margin: 0;
+        }
+
+        .navbar a:hover,
+        .dropdown:hover .dropbtn {
+            background-color: #ff0000;
+        }
+
+        #option-1 {
+            background-color: #d92323;
+            color: #ffffff;
+        }
+
+        #option-2 {
+            background-color: #732424;
+            color: #ffffff;
+        }
+
+        #option-3 {
+            background-color: #001c42;
+            color: #ffffff;
+        }
+
+        #option-4 {
+            background-color: #000000;
+            color: #ffffff;
+        }
+
+        #option-5 {
+            border-radius: 10px;
+            border: 2px solid #c5db02;
+        }
+
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background-color: #f9f9f9;
+            min-width: 160px;
+            box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+            z-index: 1;
+        }
+
+        .dropdown-content a {
+            float: none;
+            color: black;
+            padding: 12px 16px;
+            text-decoration: none;
+            display: block;
+            text-align: left;
+        }
+
+        .dropdown-content a:hover {
+            background-color: #ddd;
+        }
+
+        .dropdown:hover .dropdown-content {
+            display: block;
+        }
+
+        .bodybg img {
+            width: 100%;
+            height: 785px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Times New Roman', Times, serif;
+        }
+
+        .community-section {
+            padding: 40px;
+            background-color: #d92323;
+            border-radius: 10px;
+            margin: 20px auto;
+            max-width: 1000px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            animation: fadeIn 1.5s ease-in-out;
+        }
+
+        .community-section h1 {
+            color: #ffffff;
+            font-size: 28px;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .community-section p {
+            color: #ffffff;
+            font-size: 18px;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .community-section h2 {
+            color: #ffffff;
+            font-size: 24px;
+            margin-top: 30px;
+            margin-bottom: 15px;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .theme-toggle {
+            position: fixed;
+            top: 10px;
+            right: 10px;
+            padding: 10px;
+            background-color: #000;
+            color: #fff;
+            border: none;
+            cursor: pointer;
+            font-size: 24px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="navbar">
+        <a href="index.html">Home</a>
+        <div class="dropdown">
+            <button class="dropbtn">More
+                <i class="fa fa-caret-down"></i>
+            </button>
+
+            <div class="dropdown-content">
+                <a id="option-1" href="merch.html">Merchandise</a>
+                <a id="option-2" href="about.html">About</a>
+                <a id="option-3" href="community.html">Community</a>
+                <a id="option-4" href="https://store.steampowered.com/app/1687950/Persona_5_Royal/">Game</a>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="community-section">
+        <h1>Persona Community</h1>
+        <p>The Persona series has a vibrant and passionate community that spans across the globe. Fans of Persona 5, Persona 4, and Persona 3 come together to share their love for the games, characters, and stories. Here are some highlights of the community activities and contributions:</p>
+
+        <h2><i class="fas fa-users"></i> Persona 5 Community</h2>
+        <p>Persona 5 has garnered a massive following since its release. Fans engage in various activities such as fan art, cosplay, and fan fiction. The community is active on social media platforms like Twitter, Reddit, and Discord, where they discuss game strategies, share fan creations, and organize events.</p>
+
+        <h2><i class="fas fa-users"></i> Persona 4 Community</h2>
+        <p>Persona 4 continues to be beloved by fans, even years after its release. The community celebrates the game's characters and story through fan art, music covers, and cosplay. Persona 4's community is known for its welcoming and inclusive nature, making it a great place for new fans to join and participate.</p>
+
+        <h2><i class="fas fa-users"></i> Persona 3 Community</h2>
+        <p>Persona 3 holds a special place in the hearts of many fans. The community often revisits the game to discuss its themes, characters, and impact on the series. Fans create tribute videos, write essays, and share their experiences with the game. The Persona 3 community is dedicated to preserving the legacy of this iconic title.</p>
+
+        <h2><i class="fas fa-music"></i> Persona Music and Concerts</h2>
+        <p>The Persona series is renowned for its exceptional soundtracks. Fans often come together to celebrate the music through covers, remixes, and even live performances. Persona Music concerts, such as "Persona Super Live," feature live renditions of iconic tracks and have become a staple for fans, creating unforgettable experiences.</p>
+
+        <h2><i class="fas fa-calendar-alt"></i> Community Events and Competitions</h2>
+        <p>Persona fans frequently organize community events and competitions. These can range from in-game challenges, cosplay contests, to fan art exhibitions. Such events not only showcase the creativity of the fans but also foster a sense of camaraderie and friendly competition.</p>
+
+        <h2><i class="fas fa-comments"></i> Fan Theories and Discussions</h2>
+        <p>The rich and intricate storylines of the Persona series inspire numerous fan theories and in-depth discussions. Fans analyze character motivations, plot twists, and hidden meanings within the games. These discussions can be found on forums, YouTube channels, and podcast episodes dedicated to unraveling the mysteries of Persona.</p>
+
+        <h2><i class="fas fa-tools"></i> Modding and Custom Content</h2>
+        <p>The modding community for Persona games is active and continuously growing. Fans create custom content, including new characters, costumes, and gameplay modifications. This allows players to experience the games in new and exciting ways, extending the longevity and enjoyment of the series.</p>
+
+        <h2><i class="fas fa-hand-holding-heart"></i> Charity Initiatives</h2>
+        <p>Persona fans often come together for a good cause. Community-driven charity events, such as live streams and auctions, raise funds for various charitable organizations. These initiatives reflect the compassionate and altruistic nature of the Persona community.</p>
+
+        <h2><i class="fas fa-globe"></i> International Reach</h2>
+        <p>The Persona community is truly global, with fans from different cultures and backgrounds. This diversity is celebrated through international fan meetups, online collaborations, and multi-language content creation. The community's inclusivity and openness make it a welcoming space for all Persona enthusiasts.</p>
+
+        <h2><i class="fas fa-shopping-bag"></i> Fan-created Merchandise</h2>
+        <p>In addition to official merchandise, fans create their own unique items, such as custom-made plushies, keychains, and apparel. These fan-made products are often sold at conventions and online marketplaces, adding to the diverse range of Persona-themed goodies available.</p>
+
+        <h2><i class="fas fa-users"></i> Join the Community</h2>
+        <p>If you're a fan of the Persona series, there are many ways to get involved in the community. Join discussions on forums, participate in fan events, and share your creations. The Persona community is always excited to welcome new members and celebrate the series together.</p>
+    </div>
+
+    <button class="theme-toggle" onclick="toggleTheme()">
+        <i class="fas fa-adjust"></i>
+    </button>
+
+    <script src="theme.js">    </script>
+
+</body>
+
+</html>

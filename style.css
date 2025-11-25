@@ -1,0 +1,962 @@
+
+
+
+body{
+  overflow-x: hidden;
+}
+
+.navbar {
+    overflow: hidden;
+    background-color: #000000;
+  }
+
+.navbar a {
+    float: left;
+    font-size: 16px;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+  }
+
+  .dropdown {
+    float: left;
+    overflow: hidden;
+  }
+
+  .dropdown .dropbtn {
+    font-size: 16px;
+    border: none;
+    outline: none;
+    color: white;
+    padding: 14px 16px;
+    background-color: inherit;
+    margin: 0; 
+  }
+
+  .navbar a:hover, .dropdown:hover .dropbtn {
+    background-color: #ff0000;
+  }
+
+  #option-1 {
+    background-color: #d92323;
+    color: #ffffff;
+   }
+   #option-2 {
+    background-color: #732424;
+     color: #ffffff;
+   }
+   #option-3 {
+     background-color: #001c42;
+      color: #ffffff;
+   }
+   #option-4 {
+     background-color: #000000;
+      color: #ffffff;
+   }
+   #option-5 {
+     border-radius: 10px;
+       border: 2px solid #c5db02;
+     }
+    
+    .dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #f9f9f9;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 1;
+    }
+
+    .dropdown-content a {
+        float: none;
+        color: black;
+        padding: 12px 16px;
+        text-decoration: none;
+        display: block;
+        text-align: left;
+      }
+      .dropdown-content a:hover {
+        background-color: #ddd;
+      }
+
+      .dropdown:hover .dropdown-content {
+        display: block;
+      } 
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: 'Times New Roman', Times, serif
+      }
+
+      .bodybg img {
+        width: 100%;
+        height: 785px;
+      }
+    
+      .bodyvid img {
+        position: absolute;
+        top: 464px;
+        left: 580px;
+        width: 395px;
+        height: 265px;
+      }
+      .bodyvid video {
+        position: absolute;
+        top: 535px;
+        left: 635px;
+        width: 328px;
+        height: auto;
+        overflow: hidden;
+      }
+
+      .P5R img {
+        width: auto;
+        height: auto;
+        position: absolute;
+        top: 200px;
+        left: 170px;
+        transition: box-shadow 0.15ms;
+        cursor: pointer;
+        transition: filter 0.3s ease;
+      }
+
+      .P5R img:hover{
+          box-shadow: 10px 5px 10px rgba(0,0,0,0.15);
+          filter: grayscale(100%);
+      }
+
+      
+
+
+      .rectangle {
+        width: 700px; /* Set the width of the rectangle */
+        height: 300px; /* Set the height of the rectangle */
+        background-color: #000000; /* Background color */
+        border: 3px solid #e1b860; /* Border style */
+        margin: 20px; /* Margin around the rectangle */
+        color: #ffffff;
+        font-size: 24px;
+        padding: 20px 0;
+        border-radius: 10px;
+        position: absolute;
+        top: 130px;
+        left: 600px;
+        transition: color 2s ease;
+      }
+
+      .rectangle:hover{
+        color: rgb(255, 0, 0);
+    }
+
+      .thinker img {
+        width: auto;
+        height: auto;
+        position: absolute;
+        top: 90px;
+        left: 1210px;
+        transition: filter 0.3s ease;
+        cursor: pointer;
+      }
+
+      .thinker img:hover{
+        filter: grayscale(100%);
+    }
+
+      .takeyourheart img{
+        position: absolute;
+        width: auto;
+        height: auto;
+        top: 520px;
+        left: 1050px;
+        transition: filter 0.3s ease;
+        cursor: pointer;
+      }
+
+      .takeyourheart img:hover{
+          filter: grayscale(100%);
+      }
+
+    .P5R_logo img{
+      position: absolute;
+      width: 300px;
+      height: auto;
+      top: 550px;
+      left: 187px;
+      transition: filter 0.3s ease;
+    }
+
+    .P5R_logo img:hover{
+      box-shadow: 10px 5px 10px rgba(0,0,0,0.15);
+      filter: grayscale(100%);
+  }
+
+
+
+
+
+      h1{
+        font-size: 2.5rem;
+        font-family: 'Montserrat';
+        font-weight: normal;
+        color: #000000;
+        text-align: center;
+        margin: 2rem 0;
+      }
+      
+      .wrapper{
+        width: 90%;
+        margin: 0 auto;
+        max-width: 80rem;
+        margin-bottom: -75px;
+        margin-top: 50px;
+      }
+      
+      .cols{
+        display: -webkit-box;
+        display: -ms-flexbox;
+        display: flex;
+        -ms-flex-wrap: wrap;
+            flex-wrap: wrap;
+        -webkit-box-pack: center;
+            -ms-flex-pack: center;
+                justify-content: center;
+      }
+      
+      .col{
+        width: calc(25% - 2rem);
+        margin: 1rem;
+        cursor: pointer;
+      }
+      
+      .container{
+        -webkit-transform-style: preserve-3d;
+                transform-style: preserve-3d;
+        -webkit-perspective: 1000px;
+                perspective: 1000px;
+      }
+      
+      .front,
+      .back{
+        background-size: cover;
+        box-shadow: 0 4px 8px 0 rgba(0,0,0,0.25);
+        border-radius: 10px;
+        background-position: center;
+        -webkit-transition: -webkit-transform .7s cubic-bezier(0.4, 0.2, 0.2, 1);
+        transition: -webkit-transform .7s cubic-bezier(0.4, 0.2, 0.2, 1);
+        -o-transition: transform .7s cubic-bezier(0.4, 0.2, 0.2, 1);
+        transition: transform .7s cubic-bezier(0.4, 0.2, 0.2, 1);
+        transition: transform .7s cubic-bezier(0.4, 0.2, 0.2, 1), -webkit-transform .7s cubic-bezier(0.4, 0.2, 0.2, 1);
+        -webkit-backface-visibility: hidden;
+                backface-visibility: hidden;
+        text-align: center;
+        min-height: 280px;
+        height: auto;
+        border-radius: 10px;
+        color: #ffffff;
+        font-size: 1.5 rem;
+      }
+      
+      .back{
+        background: #000000;
+        background: -webkit-linear-gradient(45deg,  #ff0000 0%,#060303 100%);
+        background: -o-linear-gradient(45deg,  #ff0000 0%,#2b099b 100%);
+        background: linear-gradient(45deg,  #ff0000 0%,#060303 100%);
+      }
+      
+      .front:after{
+        position: absolute;
+          top: 0;
+          left: 0;
+          z-index: 1;
+          width: 100%;
+          height: 100%;
+          content: '';
+          display: block;
+          opacity: .6;
+          background-color: #000;
+          -webkit-backface-visibility: hidden;
+                  backface-visibility: hidden;
+          border-radius: 10px;
+      }
+      .container:hover .front,
+      .container:hover .back{
+          -webkit-transition: -webkit-transform .7s cubic-bezier(0.4, 0.2, 0.2, 1);
+          transition: -webkit-transform .7s cubic-bezier(0.4, 0.2, 0.2, 1);
+          -o-transition: transform .7s cubic-bezier(0.4, 0.2, 0.2, 1);
+          transition: transform .7s cubic-bezier(0.4, 0.2, 0.2, 1);
+          transition: transform .7s cubic-bezier(0.4, 0.2, 0.2, 1), -webkit-transform .7s cubic-bezier(0.4, 0.2, 0.2, 1);
+      }
+      
+      .back{
+          position: absolute;
+          top: 0;
+          left: 0;
+          width: 100%;
+      }
+      
+      .inner{
+          -webkit-transform: translateY(-50%) translateZ(60px) scale(0.94);
+                  transform: translateY(-50%) translateZ(60px) scale(0.94);
+          top: 50%;
+          position: absolute;
+          left: 0;
+          width: 100%;
+          padding: 2rem;
+          -webkit-box-sizing: border-box;
+                  box-sizing: border-box;
+          outline: 1px solid transparent;
+          -webkit-perspective: inherit;
+                  perspective: inherit;
+          z-index: 2;
+      }
+      
+      .container .back{
+          -webkit-transform: rotateY(180deg);
+                  transform: rotateY(180deg);
+          -webkit-transform-style: preserve-3d;
+                  transform-style: preserve-3d;
+                  padding: 20px;
+                  height: 410px; /* Set the height you want */
+            margin: 10px
+      }
+      
+      .container .front{
+          -webkit-transform: rotateY(0deg);
+                  transform: rotateY(0deg);
+          -webkit-transform-style: preserve-3d;
+                  transform-style: preserve-3d;
+            height: 410px; /* Set the height you want */
+      }
+      
+      .container:hover .back{
+        -webkit-transform: rotateY(0deg);
+                transform: rotateY(0deg);
+        -webkit-transform-style: preserve-3d;
+                transform-style: preserve-3d;
+      }
+      
+      .container:hover .front{
+        -webkit-transform: rotateY(-180deg);
+                transform: rotateY(-180deg);
+        -webkit-transform-style: preserve-3d;
+                transform-style: preserve-3d;
+      }
+      
+      .front .inner p{
+        font-size: 2rem;
+        margin-bottom: 2rem;
+        position: relative;
+      }
+      
+      .front .inner p:after{
+        content: '';
+        width: 4rem;
+        height: 2px;
+        position: absolute;
+        background: #C6D4DF;
+        display: block;
+        left: 0;
+        right: 0;
+        margin: 0 auto;
+        bottom: -.75rem;
+      }
+      
+      .front .inner span{
+        color: rgba(255,255,255,0.7);
+        font-family: 'Montserrat';
+        font-weight: 300;
+      }
+      
+      
+      @media screen and (max-width: 64rem){
+        .col{
+          width: calc(33.333333% - 2rem);
+        }
+      }
+      
+      @media screen and (max-width: 48rem){
+        .col{
+          width: calc(50% - 2rem);
+        }
+      }
+      
+      @media screen and (max-width: 32rem){
+        .col{
+          width: 100%;
+          margin: 0 0 2rem 0;
+        }
+      }
+
+      .bodybg2 img {
+        width: 100%;
+        height: 4000px;
+      }
+
+      .about_persona img{
+        position: absolute;
+        width: auto;
+        height: auto;
+        top: 2270px;
+        left: 200px;
+        transform: rotate(-15deg);
+      }
+
+      .bgcharac img{
+        position: absolute;
+        width: 1500px;
+        height: 850px;
+        top: 2150px;
+        left: 10px;
+        transform: rotate(-20deg);
+      }
+
+      .protagonist_card img{
+        position: absolute;
+        width: auto;
+        height: auto;
+        top: 2550px;
+        left: 170px;
+      }
+
+      .card img:hover{
+        filter: grayscale(100%);
+    }
+
+      .ryuji_card img{
+        position: absolute;
+        width: auto;
+        height: auto;
+        top: 2450px;
+        left: 380px;
+      }
+
+      
+
+      .ann_card img{
+        position: absolute;
+        width: auto;
+        height: auto;
+        top: 2350px;
+        left: 590px;
+      }
+
+
+      .makoto_card img{
+        position: absolute;
+        width: auto;
+        height: auto;
+        top: 2250px;
+        left: 800px;
+      }
+
+      .haru_card img{
+        position: absolute;
+        width: auto;
+        height: auto;
+        top: 2150px;
+        left: 1010px;
+      }
+
+      .kasumi_card img{
+        position: absolute;
+        width: auto;
+        height: auto;
+        top: 2750px;
+        left: 300px;
+      }
+
+      .morgana_card img{
+        position: absolute;
+        width: auto;
+        height: auto;
+        top: 2650px;
+        left: 510px;
+      }
+
+      .yusuke_card img{
+        position: absolute;
+        width: auto;
+        height: auto;
+        top: 2550px;
+        left: 720px;
+      }
+
+      .futaba_card img{
+        position: absolute;
+        width: auto;
+        height: auto;
+        top: 2450px;
+        left: 930px;
+      }
+
+      .goro_card img{
+        position: absolute;
+        width: auto;
+        height: auto;
+        top: 2350px;
+        left: 1140px;
+      }
+
+      .mask img{
+        position: absolute;
+        width: auto;
+        height: auto;
+        top: 2650px;
+        left: 1000px;
+        transform: rotate(-20deg);
+      }
+
+    .mature_content img{
+        position: absolute;
+        width: 250px;
+        height: auto;
+        top: 2850px;
+        left: 1140px;
+        transform: rotate(-15deg);
+    }
+
+    .charac img{
+      position: absolute;
+        width: auto;
+        height: auto;
+        top: 2800px;
+        left: 450px;
+        transform: rotate(-5deg);
+    }
+
+    .grayfilter img{
+      transition: filter 0.3s ease;
+  }
+
+    .grayfilter img:hover{
+      filter: grayscale(100%);
+  }
+
+  .goldbar img{
+    position: absolute;
+        width: 2000px;
+        height: 100px;
+        top: 5750px;
+        left: 0px;
+  }
+
+  .slider1 img{
+        position: absolute;
+        width: 1000px;
+        height: auto;
+        top: 3200px;
+        left: 300px;
+        transform: rotate(10deg);
+  }
+  .slider2 img{
+    position: absolute;
+    width: 1450px;
+    height: 1300px;
+    top: 4000px;
+    left: 100px;
+    
+}
+
+  .morganagold img{
+    position: absolute;
+        width: auto;
+        height: auto;
+        top: 3200px;
+        left: 300px;
+
+  }
+
+  .star1 img{
+    position: absolute;
+        width: auto;
+        height: auto;
+        top: 3200px;
+        left: 800px;
+  }
+
+  .org2 img{
+    position: absolute;
+        width: auto;
+        height: auto;
+        top: 3210px;
+        left: 300px;
+        transform: rotate(10deg);
+  }
+
+  .P5R_logo2 img{
+    position: absolute;
+    width: 300px;
+    height: auto;
+    top: 3670px;
+        left: 580px;
+        transform: rotate(3deg);
+  }
+
+  .memengold img{
+    position: absolute;
+    width: auto;
+    height: auto;
+    top: 4070px;
+        left: 180px;
+  }
+
+  .badgegold img{
+    position: absolute;
+    width: auto;
+    height: auto;
+    top: 3720px;
+        left: 250px;
+  }
+
+  .protagold img{
+    position: absolute;
+    width: auto;
+    height: auto;
+    top: 4500px;
+    left: 230px;
+  }
+
+  .yoshigold img{
+    position: absolute;
+    width: auto;
+    height: auto;
+    top: 4800px;
+    left: 50px;
+  }
+
+  .twitter img{
+    position: absolute;
+    width: auto;
+    height: 100px;
+    top: 2930px;
+    left: 990px;
+    transform: rotate(-15deg);
+    transition: opacity 0.15;
+  }
+
+  .facebook img{
+    position: absolute;
+    width: auto;
+    height: 80px;
+    top: 2975px;
+    left: 850px;
+    transform: rotate(-15deg);
+    transition: opacity 0.15;
+  }
+
+  .instagram img{
+    position: absolute;
+    width: auto;
+    height: 85px;
+    top: 3010px;
+    left: 755px;
+    transform: rotate(-15deg);
+    transition: opacity 0.15;
+  }
+
+  .discord img{
+    position: absolute;
+    width: auto;
+    height: 85px;
+    top: 3045px;
+    left: 610px;
+    transform: rotate(-15deg);
+    transition: opacity 0.15;
+  }
+
+  .opacity img:hover{
+    opacity: 0.8;
+  }
+
+  .rectangle2 {
+    width: 700px; /* Set the width of the rectangle */
+    height: 150px; /* Set the height of the rectangle */
+    background-color: #000000; /* Background color */
+    border: 3px solid #e1b860; /* Border style */
+    margin: 20px; /* Margin around the rectangle */
+    color: #ffffff;
+    font-size: 24px;
+    padding: 20px 0;
+    border-radius: 10px;
+    position: absolute;
+    top: 4170px;
+    left: 550px;
+    transition: color 2s ease;
+  }
+
+  .rectangle2:hover{
+    color: #e1b860;
+}
+
+.rectangle3 {
+  width: 700px; /* Set the width of the rectangle */
+  height: 180px; /* Set the height of the rectangle */
+  background-color: #000000; /* Background color */
+  border: 3px solid #e1b860; /* Border style */
+  margin: 20px; /* Margin around the rectangle */
+  color: #ffffff;
+  font-size: 24px;
+  padding: 20px 0;
+  border-radius: 10px;
+  position: absolute;
+  top: 4520px;
+  left: 550px;
+  transition: color 2s ease;
+}
+
+.rectangle3:hover{
+  color: #e1b860;
+}
+
+.rectangle4 {
+  width: 700px; /* Set the width of the rectangle */
+  height: 160px; /* Set the height of the rectangle */
+  background-color: #000000; /* Background color */
+  border: 3px solid #e1b860; /* Border style */
+  margin: 20px; /* Margin around the rectangle */
+  color: #ffffff;
+  font-size: 24px;
+  padding: 20px 0;
+  border-radius: 10px;
+  position: absolute;
+  top: 4850px;
+  left: 550px;
+  transition: color 2s ease;
+}
+
+.rectangle4:hover{
+  color: #e1b860;
+}
+
+
+.Blackfirst{
+  width: 700px; /* Set the width of the rectangle */
+  height: 10px; /* Set the height of the rectangle */
+  background-color: #000000; /* Background color */
+  border: 3px solid #000000; /* Border style */
+  margin: 20px; /* Margin around the rectangle */
+  color: #ffffff;
+  font-size: 42px;
+  padding: 20px 0;
+  border-radius: 10px;
+  position: absolute;
+  top: 4085px;
+  left: 600px;
+  transition: color 2s ease;
+}
+
+.Blacksec{
+  width: 700px; /* Set the width of the rectangle */
+  height: 10px; /* Set the height of the rectangle */
+  background-color: #000000; /* Background color */
+  border: 3px solid #000000; /* Border style */
+  margin: 20px; /* Margin around the rectangle */
+  color: #ffffff;
+  font-size: 42px;
+  padding: 20px 0;
+  border-radius: 10px;
+  position: absolute;
+  top: 4435px;
+  left: 600px;
+  transition: color 2s ease;
+}
+
+.Blackthird{
+  width: 700px; /* Set the width of the rectangle */
+  height: 10px; /* Set the height of the rectangle */
+  background-color: #000000; /* Background color */
+  border: 3px solid #000000; /* Border style */
+  margin: 20px; /* Margin around the rectangle */
+  color: #ffffff;
+  font-size: 42px;
+  padding: 20px 0;
+  border-radius: 10px;
+  position: absolute;
+  top: 4765px;
+  left: 600px;
+  transition: color 2s ease;
+}
+
+.frame1per img{
+  position: absolute;
+    width: auto;
+    height: auto;
+    top: 5275px;
+    left: 970px;
+}
+
+.frame2per img{
+  position: absolute;
+    width: auto;
+    height: auto;
+    top: 5275px;
+    left: 670px;
+}
+
+.frame3per img{
+  position: absolute;
+    width: auto;
+    height: auto;
+    top: 5275px;
+    left: 370px;
+}
+
+.frame4per img{
+  position: absolute;
+    width: auto;
+    height: auto;
+    top: 5275px;
+    left: 70px;
+}
+
+.frame5per img{
+  position: absolute;
+    width: auto;
+    height: auto;
+    top: 5475px;
+    left: 70px;
+}
+
+.frame6per img{
+  position: absolute;
+    width: auto;
+    height: auto;
+    top: 5475px;
+    left: 370px;
+}
+
+.frame7per img{
+  position: absolute;
+    width: auto;
+    height: auto;
+    top: 5475px;
+    left: 670px;
+}
+
+.frame8per img{
+  position: absolute;
+    width: auto;
+    height: auto;
+    top: 5475px;
+    left: 970px;
+}
+
+.cardcard img {
+  position: absolute;
+  width: auto;
+  height: auto;
+  top: 5075px;
+  left: 1270px;
+}
+
+.cardcard2 img {
+  position: absolute;
+  width: auto;
+  height: auto;
+  top: 4875px;
+  left: 1270px;
+}
+
+.cardcard3 img {
+  position: absolute;
+  width: auto;
+  height: auto;
+  top: 4675px;
+  left: 1270px;
+}
+
+.cardcard4 img {
+  position: absolute;
+  width: auto;
+  height: auto;
+  top: 4475px;
+  left: 1270px;
+}
+
+.cardcard5 img {
+  position: absolute;
+  width: auto;
+  height: auto;
+  top: 4275px;
+  left: 1270px;
+}
+
+.cardcard6 img {
+  position: absolute;
+  width: auto;
+  height: auto;
+  top: 4075px;
+  left: 1270px;
+}
+
+.cardcard7 img {
+  position: absolute;
+  width: auto;
+  height: auto;
+  top: 3875px;
+  left: 1270px;
+}
+
+.cardcard8 img {
+  position: absolute;
+  width: auto;
+  height: auto;
+  top: 5075px;
+  left: 1010px;
+}
+
+.cardcard9 img {
+  position: absolute;
+  width: auto;
+  height: auto;
+  top: 5075px;
+  left: 750px;
+}
+
+.cardcard10 img {
+  position: absolute;
+  width: auto;
+  height: auto;
+  top: 5075px;
+  left: 490px;
+}
+
+.cardcard11 img {
+  position: absolute;
+  width: auto;
+  height: auto;
+  top: 5075px;
+  left: 230px;
+}
+
+.cardcard12 img {
+  position: absolute;
+  width: auto;
+  height: auto;
+  top: 5075px;
+  left: -10px;
+}
+
+
+.theme-toggle {
+  position: fixed;
+  top: 10px;
+  right: 10px;
+  padding: 10px;
+  background-color: #000;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  font-size: 24px;
+}
+
+
+
+
+
+      
+      
+      

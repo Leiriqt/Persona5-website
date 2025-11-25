@@ -1,0 +1,577 @@
+/* Dark Theme */
+body[data-theme='dark'] {
+    background-color: #121212;
+    color: #ffffff;
+}
+
+body[data-theme='dark'] .navbar {
+    background-color: #1a1a1a;
+}
+
+body[data-theme='dark'] .navbar a,
+body[data-theme='dark'] .dropdown .dropbtn {
+    color: #ffffff;
+}
+
+body[data-theme='dark'] .navbar a:hover,
+body[data-theme='dark'] .dropdown .dropbtn:hover {
+    background-color: #333333;
+}
+
+body[data-theme='dark'] .dropdown-content {
+    background-color: #1a1a1a;
+}
+
+body[data-theme='dark'] .dropdown-content a {
+    color: #ffffff;
+}
+
+body[data-theme='dark'] .dropdown-content a:hover {
+    background-color: #333333;
+}
+
+
+
+
+
+        body[data-theme='dark'] #option-1 {
+    background-color: #8b0000;
+    color: #e0e0e0;
+}
+
+        body[data-theme='dark'] #option-2 {
+    background-color: #3d0f0f;
+    color: #e0e0e0;
+}
+
+        body[data-theme='dark'] #option-3 {
+    background-color: #001a33;
+    color: #e0e0e0;
+}
+
+        body[data-theme='dark'] #option-4 {
+    background-color: #080808;
+    color: #e0e0e0;
+}
+
+
+body[data-theme='dark'] .navbar a:hover, 
+body[data-theme='dark'] .dropdown:hover .dropbtn {
+    background-color: #333333;
+}
+
+
+body[data-theme='dark'] .about-section {
+    background-color: #333333;
+}
+
+body[data-theme='dark'] .button {
+    background-color: #444444;
+}
+
+body[data-theme='dark'] .button:hover {
+    background-color: #555555;
+}
+
+body[data-theme='dark'] .card img {
+    filter: grayscale(100%) brightness(0.7);
+}
+
+body[data-theme='dark'] .table-header, 
+body[data-theme='dark'] .community-section, 
+body[data-theme='dark'] .modal-content{
+    background-color: #444444;
+}
+
+body[data-theme='dark'] .col {
+    color: #000000;
+}
+
+body[data-theme='dark'] .back{
+    
+    background: #cedce7;
+    background: -webkit-linear-gradient(45deg,  #ffffff 0%,#060303 100%);
+    background: -o-linear-gradient(45deg,  #ffffff 0%,#2b099b 100%);
+    background: linear-gradient(45deg,  #ffffff 0%,#060303 100%);
+    color: #000000;
+}
+
+
+body[data-theme='dark'] .component,
+body[data-theme='dark'] .inner,
+body[data-theme='dark'] .inner_2
+{
+    color: #ffffff;
+}
+
+
+
+body[data-theme='dark'] .bodybg img,
+body[data-theme='dark'] .bodybg2 img,
+body[data-theme='dark'] .bgcharac img,
+body[data-theme='dark'] .slider1 img,
+body[data-theme='dark'] .slider2 img,
+body[data-theme='dark'] .frame1per img,
+body[data-theme='dark'] .frame2per img,
+body[data-theme='dark'] .frame3per img,
+body[data-theme='dark'] .frame4per img,
+body[data-theme='dark'] .frame5per img,
+body[data-theme='dark'] .frame6per img,
+body[data-theme='dark'] .frame7per img,
+body[data-theme='dark'] .frame8per img,
+body[data-theme='dark'] .cardcard img,
+body[data-theme='dark'] .cardcard2 img,
+body[data-theme='dark'] .cardcard3 img,
+body[data-theme='dark'] .cardcard4 img,
+body[data-theme='dark'] .cardcard5 img,
+body[data-theme='dark'] .cardcard6 img,
+body[data-theme='dark'] .cardcard7 img,
+body[data-theme='dark'] .cardcard8 img,
+body[data-theme='dark'] .cardcard9 img,
+body[data-theme='dark'] .cardcard10 img,
+body[data-theme='dark'] .cardcard11 img,
+body[data-theme='dark'] .cardcard12 img {
+    filter: brightness(0.7);
+}
+
+body[data-theme='dark'] .rectangle,
+body[data-theme='dark'] .rectangle2,
+body[data-theme='dark'] .rectangle3,
+body[data-theme='dark'] .rectangle4 {
+    background-color: #333333;
+    color: #ffffff;
+}
+
+body[data-theme='dark'] .Blackfirst,
+body[data-theme='dark'] .Blacksec,
+body[data-theme='dark'] .Blackthird {
+    background-color: #000000;
+    color: #ffffff;
+}
+
+/* Red Theme */
+body[data-theme='red'] {
+    background-color: #ffcccc;
+    color: #660000;
+}
+
+body[data-theme='red'] .navbar {
+    background-color: #990000;
+}
+
+body[data-theme='red'] .navbar a,
+body[data-theme='red'] .dropdown .dropbtn {
+    color: #ffffff;
+}
+
+body[data-theme='red'] .navbar a:hover,
+body[data-theme='red'] .dropdown .dropbtn:hover {
+    background-color: #cc0000;
+}
+
+body[data-theme='red'] .dropdown-content {
+    background-color: #990000;
+}
+
+body[data-theme='red'] .dropdown-content a {
+    color: #ffffff;
+}
+
+body[data-theme='red'] .dropdown-content a:hover {
+    background-color: #cc0000;
+}
+
+body[data-theme='red'] #option-1 {
+    background-color: #ff4d4d;
+    color: #ffffff;
+}
+
+body[data-theme='red'] #option-2 {
+    background-color: #cc3333;
+    color: #ffffff;
+}
+
+body[data-theme='red'] #option-3 {
+    background-color: #990000;
+    color: #ffffff;
+}
+
+body[data-theme='red'] #option-4 {
+    background-color: #660000;
+    color: #ffffff;
+}
+body[data-theme='red'] .navbar a:hover, 
+body[data-theme='red'] .dropdown:hover .dropbtn {
+    background-color: #cc0000;
+}
+
+body[data-theme='red'] .about-section {
+    background-color: #cc0000;
+}
+
+body[data-theme='red'] .button {
+    background-color: #cc0000;
+}
+
+body[data-theme='red'] .button:hover {
+    background-color: #ff6666;
+}
+
+body[data-theme='red'] .card img {
+    filter: sepia(100%) hue-rotate(180deg);
+}
+
+body[data-theme='red'] .table-header, 
+body[data-theme='red'] .community-section {
+    background-color: #990000;
+}
+
+body[data-theme='red'] .col {
+    color: #ff6666;
+}
+
+body[data-theme='red'] .back{
+    
+    background: #cedce7;
+    background: -webkit-linear-gradient(45deg,  #990000 0%,#060303 100%);
+    background: -o-linear-gradient(45deg,  #990000 0%,#2b099b 100%);
+    background: linear-gradient(45deg,  #990000 0%,#060303 100%);
+    color: #ff6666;
+}
+
+body[data-theme='red'] .component,
+body[data-theme='red'] .inner,
+body[data-theme='red'] .inner_2
+{
+    color: #ff6666;
+}
+
+body[data-theme='red'] .bodybg img,
+body[data-theme='red'] .bodybg2 img,
+body[data-theme='red'] .bgcharac img,
+body[data-theme='red'] .slider1 img,
+body[data-theme='red'] .slider2 img,
+body[data-theme='red'] .frame1per img,
+body[data-theme='red'] .frame2per img,
+body[data-theme='red'] .frame3per img,
+body[data-theme='red'] .frame4per img,
+body[data-theme='red'] .frame5per img,
+body[data-theme='red'] .frame6per img,
+body[data-theme='red'] .frame7per img,
+body[data-theme='red'] .frame8per img,
+body[data-theme='red'] .cardcard img,
+body[data-theme='red'] .cardcard2 img,
+body[data-theme='red'] .cardcard3 img,
+body[data-theme='red'] .cardcard4 img,
+body[data-theme='red'] .cardcard5 img,
+body[data-theme='red'] .cardcard6 img,
+body[data-theme='red'] .cardcard7 img,
+body[data-theme='red'] .cardcard8 img,
+body[data-theme='red'] .cardcard9 img,
+body[data-theme='red'] .cardcard10 img,
+body[data-theme='red'] .cardcard11 img,
+body[data-theme='red'] .cardcard12 img {
+    filter: sepia(100%) hue-rotate(180deg);
+}
+
+body[data-theme='red'] .rectangle,
+body[data-theme='red'] .rectangle2,
+body[data-theme='red'] .rectangle3,
+body[data-theme='red'] .rectangle4 {
+    background-color: #cc0000;
+    color: #ffffff;
+}
+
+body[data-theme='red'] .Blackfirst,
+body[data-theme='red'] .Blacksec,
+body[data-theme='red'] .Blackthird {
+    background-color: #000000;
+    color: #ffffff;
+}
+
+/* Blue Theme */
+body[data-theme='blue'] {
+    background-color: #cceeff;
+    color: #003366;
+}
+
+body[data-theme='blue'] .navbar {
+    background-color: #004080;
+}
+
+body[data-theme='blue'] .navbar a,
+body[data-theme='blue'] .dropdown .dropbtn {
+    color: #ffffff;
+}
+
+body[data-theme='blue'] .navbar a:hover,
+body[data-theme='blue'] .dropdown .dropbtn:hover {
+    background-color: #0059b3;
+}
+
+body[data-theme='blue'] .dropdown-content {
+    background-color: #004080;
+}
+
+body[data-theme='blue'] .dropdown-content a {
+    color: #ffffff;
+}
+
+body[data-theme='blue'] .dropdown-content a:hover {
+    background-color: #0059b3;
+}
+
+
+body[data-theme='blue'] #option-1 {
+    background-color: #66b3ff;
+    color: #ffffff;
+}
+
+body[data-theme='blue'] #option-2 {
+    background-color: #3385ff;
+    color: #ffffff;
+}
+
+body[data-theme='blue'] #option-3 {
+    background-color: #0059b3;
+    color: #ffffff;
+}
+
+body[data-theme='blue'] #option-4 {
+    background-color: #003366;
+    color: #ffffff;
+}
+body[data-theme='blue'] .navbar a:hover, 
+body[data-theme='blue'] .dropdown:hover .dropbtn {
+    background-color: #0059b3;
+}
+
+body[data-theme='blue'] .about-section {
+    background-color: #0066cc;
+}
+
+body[data-theme='blue'] .button {
+    background-color: #0066cc;
+}
+
+body[data-theme='blue'] .button:hover {
+    background-color: #6699ff;
+}
+
+body[data-theme='blue'] .card img {
+    filter: hue-rotate(180deg);
+}
+
+body[data-theme='blue'] .table-header, 
+body[data-theme='blue'] .community-section  {
+    background-color: #004080;
+}
+
+body[data-theme='blue'] .col {
+    color: #0066cc;
+}
+
+body[data-theme='blue'] .back{
+    
+    background: #cedce7;
+    background: -webkit-linear-gradient(45deg,  #004080 0%,#060303 100%);
+    background: -o-linear-gradient(45deg,  #004080 0%,#2b099b 100%);
+    background: linear-gradient(45deg,  #004080 0%,#060303 100%);
+    color: #0066cc;
+}
+
+
+body[data-theme='blue'] .component,
+body[data-theme='blue'] .inner,
+body[data-theme='blue'] .inner_2
+{
+    color: #0066cc;
+}
+
+body[data-theme='blue'] .bodybg img,
+body[data-theme='blue'] .bodybg2 img,
+body[data-theme='blue'] .bgcharac img,
+body[data-theme='blue'] .slider1 img,
+body[data-theme='blue'] .slider2 img,
+body[data-theme='blue'] .frame1per img,
+body[data-theme='blue'] .frame2per img,
+body[data-theme='blue'] .frame3per img,
+body[data-theme='blue'] .frame4per img,
+body[data-theme='blue'] .frame5per img,
+body[data-theme='blue'] .frame6per img,
+body[data-theme='blue'] .frame7per img,
+body[data-theme='blue'] .frame8per img,
+body[data-theme='blue'] .cardcard img,
+body[data-theme='blue'] .cardcard2 img,
+body[data-theme='blue'] .cardcard3 img,
+body[data-theme='blue'] .cardcard4 img,
+body[data-theme='blue'] .cardcard5 img,
+body[data-theme='blue'] .cardcard6 img,
+body[data-theme='blue'] .cardcard7 img,
+body[data-theme='blue'] .cardcard8 img,
+body[data-theme='blue'] .cardcard9 img,
+body[data-theme='blue'] .cardcard10 img,
+body[data-theme='blue'] .cardcard11 img,
+body[data-theme='blue'] .cardcard12 img {
+    filter: hue-rotate(180deg);
+}
+
+body[data-theme='blue'] .rectangle,
+body[data-theme='blue'] .rectangle2,
+body[data-theme='blue'] .rectangle3,
+body[data-theme='blue'] .rectangle4 {
+    background-color: #0066cc;
+    color: #ffffff;
+}
+
+body[data-theme='blue'] .Blackfirst,
+body[data-theme='blue'] .Blacksec,
+body[data-theme='blue'] .Blackthird {
+    background-color: #000000;
+    color: #ffffff;
+}
+
+/* Green Theme */
+body[data-theme='green'] {
+    background-color: #ccffcc;
+    color: #003300;
+}
+
+body[data-theme='green'] .navbar {
+    background-color: #006600;
+}
+
+body[data-theme='green'] .navbar a,
+body[data-theme='green'] .dropdown .dropbtn {
+    color: #ffffff;
+}
+
+body[data-theme='green'] .navbar a:hover,
+body[data-theme='green'] .dropdown .dropbtn:hover {
+    background-color: #009900;
+}
+
+body[data-theme='green'] .dropdown-content {
+    background-color: #006600;
+}
+
+body[data-theme='green'] .dropdown-content a {
+    color: #ffffff;
+}
+
+body[data-theme='green'] .dropdown-content a:hover {
+    background-color: #009900;
+}
+
+body[data-theme='green'] #option-1 {
+    background-color: #66cc66;
+    color: #ffffff;
+}
+
+body[data-theme='green'] #option-2 {
+    background-color: #339933;
+    color: #ffffff;
+}
+
+body[data-theme='green'] #option-3 {
+    background-color: #007700;
+    color: #ffffff;
+}
+
+body[data-theme='green'] #option-4 {
+    background-color: #004d00;
+    color: #ffffff;
+}
+body[data-theme='green'] .navbar a:hover, 
+body[data-theme='green'] .dropdown:hover .dropbtn {
+    background-color: #009900;
+}
+
+body[data-theme='green'] .about-section {
+    background-color: #009900;
+}
+
+body[data-theme='green'] .button {
+    background-color: #009900;
+}
+
+body[data-theme='green'] .button:hover {
+    background-color: #66ff66;
+}
+
+body[data-theme='green'] .card img {
+    filter: hue-rotate(90deg);
+}
+
+body[data-theme='green'] .table-header, 
+body[data-theme='green'] .community-section  {
+    background-color: #009900;
+}
+
+body[data-theme='green'] .col {
+    color: #66ff66;
+}
+
+body[data-theme='green'] .back{
+    
+    background: #cedce7;
+    background: -webkit-linear-gradient(45deg,  #009900 0%,#060303 100%);
+    background: -o-linear-gradient(45deg,  #009900 0%,#2b099b 100%);
+    background: linear-gradient(45deg,  #009900 0%,#060303 100%);
+    color: #66ff66;
+}
+
+body[data-theme='green'] .component{
+    color: #66ff66;
+}
+
+body[data-theme='green'] .component,
+body[data-theme='green'] .inner,
+body[data-theme='green'] .inner_2
+{
+    color: #66ff66;
+}
+
+
+body[data-theme='green'] .bodybg img,
+body[data-theme='green'] .bodybg2 img,
+body[data-theme='green'] .bgcharac img,
+body[data-theme='green'] .slider1 img,
+body[data-theme='green'] .slider2 img,
+body[data-theme='green'] .frame1per img,
+body[data-theme='green'] .frame2per img,
+body[data-theme='green'] .frame3per img,
+body[data-theme='green'] .frame4per img,
+body[data-theme='green'] .frame5per img,
+body[data-theme='green'] .frame6per img,
+body[data-theme='green'] .frame7per img,
+body[data-theme='green'] .frame8per img,
+body[data-theme='green'] .cardcard img,
+body[data-theme='green'] .cardcard2 img,
+body[data-theme='green'] .cardcard3 img,
+body[data-theme='green'] .cardcard4 img,
+body[data-theme='green'] .cardcard5 img,
+body[data-theme='green'] .cardcard6 img,
+body[data-theme='green'] .cardcard7 img,
+body[data-theme='green'] .cardcard8 img,
+body[data-theme='green'] .cardcard9 img,
+body[data-theme='green'] .cardcard10 img,
+body[data-theme='green'] .cardcard11 img,
+body[data-theme='green'] .cardcard12 img {
+    filter: hue-rotate(90deg);
+}
+
+body[data-theme='green'] .rectangle,
+body[data-theme='green'] .rectangle2,
+body[data-theme='green'] .rectangle3,
+body[data-theme='green'] .rectangle4 {
+    background-color: #009900;
+    color: #ffffff;
+}
+
+body[data-theme='green'] .Blackfirst,
+body[data-theme='green'] .Blacksec,
+body[data-theme='green'] .Blackthird {
+    background-color: #000000;
+    color: #ffffff;
+}

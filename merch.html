@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Merchandise</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<style>
+
+body{
+    overflow-x: hidden;
+
+  }
+  
+  .navbar {
+      overflow: hidden;
+      background-color: #000000;
+    }
+  
+  .navbar a {
+      float: left;
+      font-size: 16px;
+      color: white;
+      text-align: center;
+      padding: 14px 16px;
+      text-decoration: none;
+    }
+  
+    .dropdown {
+      float: left;
+      overflow: hidden;
+    }
+  
+    .dropdown .dropbtn {
+      font-size: 16px;
+      border: none;
+      outline: none;
+      color: white;
+      padding: 14px 16px;
+      background-color: inherit;
+      margin: 0; 
+    }
+  
+    .navbar a:hover, .dropdown:hover .dropbtn {
+      background-color: #ff0000;
+    }
+  
+    #option-1 {
+      background-color: #d92323;
+      color: #ffffff;
+     }
+     #option-2 {
+      background-color: #732424;
+       color: #ffffff;
+     }
+     #option-3 {
+       background-color: #001c42;
+        color: #ffffff;
+     }
+     #option-4 {
+       background-color: #000000;
+        color: #ffffff;
+     }
+     #option-5 {
+       border-radius: 10px;
+         border: 2px solid #c5db02;
+       }
+      
+      .dropdown-content {
+      display: none;
+      position: absolute;
+      background-color: #f9f9f9;
+      min-width: 160px;
+      box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+      z-index: 1;
+      }
+  
+      .dropdown-content a {
+          float: none;
+          color: black;
+          padding: 12px 16px;
+          text-decoration: none;
+          display: block;
+          text-align: left;
+        }
+        .dropdown-content a:hover {
+          background-color: #ddd;
+        }
+  
+        .dropdown:hover .dropdown-content {
+          display: block;
+        } 
+
+  
+        * {
+          margin: 0;
+          padding: 0;
+          box-sizing: border-box;
+          font-family: 'Times New Roman', Times, serif
+        }
+
+        body {
+          font-family: 'lato', sans-serif;
+        }
+        .container {
+          max-width: 1000px;
+          margin-left: auto;
+          margin-right: auto;
+          margin-top: 50px;
+          padding-left: 10px;
+          padding-right: 10px;
+        }
+        
+        h2 {
+          font-size: 46px;
+          margin: 20px 0;
+          text-align: center;
+          small {
+            font-size: 0.5em;
+          }
+        }
+        
+        .responsive-table {
+          li {
+            border-radius: 3px;
+            padding: 25px 30px;
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 25px;
+          }
+          .table-header {
+            background-color: #ff0000;
+            font-size: 18px;
+            text-transform: uppercase;
+            letter-spacing: 0.03em;
+            color: white;
+          }
+          .table-row {
+            background-color: #ffffff;
+            box-shadow: 0px 0px 9px 0px rgba(0,0,0,0.1);
+          }
+          .col-1 {
+            flex-basis: 40%;
+            
+          }
+          .col-2 {
+            flex-basis: 40%;
+           
+          }
+          .col-3 {
+            flex-basis: 40%;
+          }
+          .col-4 {
+            flex-basis: 25%;
+          }
+
+
+          
+          @media all and (max-width: 767px) {
+            .table-header {
+              display: none;
+              
+            }
+
+            li {
+              display: block;
+            }
+            .col {
+              
+              flex-basis: 100%;
+              
+              
+            }
+            .col {
+              display: flex;
+              padding: 10px 0;
+              &:before {
+                color: #000000;
+                padding-right: 10px;
+                content: attr(data-label);
+                flex-basis: 50%;
+                text-align: right;
+                
+              }
+            }
+          }
+        }
+
+
+
+.theme-toggle {
+        position: fixed;
+        top: 10px;
+        right: 10px;
+        padding: 10px;
+        background-color: #000;
+        color: #fff;
+        border: none;
+        cursor: pointer;
+        font-size: 24px;
+    }
+
+            /* Modal styles */
+            .modal {
+            display: none;
+            position: fixed;
+            z-index: 1;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            overflow: auto;
+            background-color: rgb(0, 0, 0);
+            background-color: rgba(0, 0, 0, 0.4);
+            padding-top: 60px;
+        }
+
+        .modal-content {
+            background-color: #fefefe;
+            margin: 5% auto;
+            padding: 20px;
+            border: 1px solid #888;
+            width: 80%;
+            max-width: 500px;
+            border-radius: 10px;
+        }
+
+        .close {
+            color: #aaa;
+            float: right;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .close:hover,
+        .close:focus {
+            color: black;
+            text-decoration: none;
+            cursor: pointer;
+        }
+    </style>
+<body>
+
+    <div class="navbar">
+        <a href="index.html">Home</a>
+        <div class="dropdown">
+            <button class="dropbtn">More
+                <i class="fa fa-caret-down"></i>
+            </button>
+
+            <div class="dropdown-content">
+                <a id="option-1" href="merch.html">Merchandise</a>
+                <a id="option-2" href="about.html">About</a>
+                <a id="option-3" href="community.html">Community</a>
+                <a id="option-4" href="game.html">Game</a>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="container">
+      <h2>Persona 5 Merchandise</h2>
+      <p style="text-align: center; font-size: 14px; color: gray;">Click on an item to learn more.</p>
+      <ul class="responsive-table">
+          <li class="table-header">
+              <div class="col col-1">Item</div>
+              <div class="col col-2">Category</div>
+              <div class="col col-3">Price</div>
+              <div class="col col-4">Availability</div>
+          </li>
+          <li class="table-row item" data-modal="modalJokersMask" onclick="openModal('modalJokersMask')">
+              <div class="col col-1" data-label="Item">Joker's Mask</div>
+              <div class="col col-2" data-label="Category">Cosplay</div>
+              <div class="col col-3" data-label="Price">$30</div>
+              <div class="col col-4" data-label="Availability">In Stock</div>
+          </li>
+          <li class="table-row item" data-modal="modalSoundtrack" onclick="openModal('modalSoundtrack')">
+              <div class="col col-1" data-label="Item">Persona 5 Soundtrack</div>
+              <div class="col col-2" data-label="Category">Music</div>
+              <div class="col col-3" data-label="Price">$50</div>
+              <div class="col col-4" data-label="Availability">Limited Edition</div>
+          </li>
+          <li class="table-row item" data-modal="modalMorganaplush" onclick="openModal('modalMorganaplush')">
+              <div class="col col-1" data-label="Item">Morgana Plush</div>
+              <div class="col col-2" data-label="Category">Plushies</div>
+              <div class="col col-3" data-label="Price">$25</div>
+              <div class="col col-4" data-label="Availability">Pre-Order</div>
+          </li>
+          <li class="table-row item" data-modal="modalAkechiFigure" onclick="openModal('modalAkechiFigure')">
+              <div class="col col-1" data-label="Item">Goro Akechi Figure</div>
+              <div class="col col-2" data-label="Category">Figures</div>
+              <div class="col col-3" data-label="Price">$60</div>
+              <div class="col col-4" data-label="Availability">In Stock</div>
+          </li>
+          <li class="table-row item" data-modal="modalPhantomThievesShirt" onclick="openModal('modalPhantomThievesShirt')">
+              <div class="col col-1" data-label="Item">Phantom Thieves T-Shirt</div>
+              <div class="col col-2" data-label="Category">Apparel</div>
+              <div class="col col-3" data-label="Price">$35</div>
+              <div class="col col-4" data-label="Availability">Limited Stock</div>
+          </li>
+          <li class="table-row item" data-modal="modalP5Artbook" onclick="openModal('modalP5Artbook')">
+              <div class="col col-1" data-label="Item">Persona 5 Artbook</div>
+              <div class="col col-2" data-label="Category">Books</div>
+              <div class="col col-3" data-label="Price">$40</div>
+              <div class="col col-4" data-label="Availability">In Stock</div>
+          </li>
+      </ul>
+  </div>
+
+  <button class="theme-toggle" onclick="toggleTheme()">
+      <i class="fas fa-adjust"></i>
+  </button>
+
+  <!-- Modals -->
+  <div class="modal" id="modalJokersMask">
+      <div class="modal-content">
+          <span class="close" onclick="closeModal('modalJokersMask')">&times;</span>
+          <h2>Joker's Mask</h2>
+          <img src="cover.webp" alt="Joker's Mask" style="width:100%; border-radius:10px;">
+          <p>A high-quality replica of Joker's iconic mask from Persona 5.</p>
+      </div>
+  </div>
+
+  <div class="modal" id="modalSoundtrack">
+      <div class="modal-content">
+          <span class="close" onclick="closeModal('modalSoundtrack')">&times;</span>
+          <h2>Persona 5 Soundtrack</h2>
+          <img src="soundtrack.webp" alt="Persona 5 Soundtrack" style="width:100%; border-radius:10px;">
+          <p>The official Persona 5 soundtrack featuring its stylish and memorable music.</p>
+      </div>
+  </div>
+
+  <div class="modal" id="modalMorganaplush">
+      <div class="modal-content">
+          <span class="close" onclick="closeModal('modalMorganaplush')">&times;</span>
+          <h2>Morgana Plush</h2>
+          <img src="morganaplush.webp" alt="Morgana Plush" style="width:100%; border-radius:10px;">
+          <p>A soft and adorable Morgana plush to keep you company.</p>
+      </div>
+  </div>
+
+  <div class="modal" id="modalAkechiFigure">
+      <div class="modal-content">
+          <span class="close" onclick="closeModal('modalAkechiFigure')">&times;</span>
+          <h2>Goro Akechi Figure</h2>
+          <img src="akechi_goro_figure.webp" alt="Goro Akechi Figure" style="width:100%; border-radius:10px;">
+          <p>A detailed figure of Goro Akechi in his detective attire.</p>
+      </div>
+  </div>
+
+  <div class="modal" id="modalPhantomThievesShirt">
+      <div class="modal-content">
+          <span class="close" onclick="closeModal('modalPhantomThievesShirt')">&times;</span>
+          <h2>Phantom Thieves T-Shirt</h2>
+          <img src="phantom_thieves-t-shirt.webp" alt="Phantom Thieves T-Shirt" style="width:100%; border-radius:10px;">
+          <p>Show your allegiance to the Phantom Thieves with this stylish T-shirt.</p>
+      </div>
+  </div>
+
+  <div class="modal" id="modalP5Artbook">
+      <div class="modal-content">
+          <span class="close" onclick="closeModal('modalP5Artbook')">&times;</span>
+          <h2>Persona 5 Artbook</h2>
+          <img src="p5r_artbook.webp" alt="Persona 5 Artbook" style="width:100%; border-radius:10px;">
+          <p>A beautiful collection of artwork and designs from Persona 5.</p>
+      </div>
+  </div>
+
+
+  <button class="theme-toggle" onclick="toggleTheme()">
+    <i class="fas fa-adjust"></i>
+</button>
+
+<script src="theme.js"></script>
+
+  <script>
+    function openModal(modalId) {
+        document.getElementById(modalId).style.display = "block";
+    }
+
+    function closeModal(modalId) {
+        document.getElementById(modalId).style.display = "none";
+    }
+
+    window.onclick = function(event) {
+        const modals = document.getElementsByClassName('modal');
+        for (let i = 0; i < modals.length; i++) {
+            if (event.target == modals[i]) {
+                modals[i].style.display = "none";
+            }
+        }
+    }
+  </script>
+
+
+
+
+
+
+</body>
+
+</html>
